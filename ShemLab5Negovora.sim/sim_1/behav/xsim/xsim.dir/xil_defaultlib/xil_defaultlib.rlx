@@ -1,0 +1,18 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v,1738344069,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/ASCII_To_HEX.v,,blk_mem_gen_0,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sim_1/new/testbench.v,1738227833,verilog,,,,testbench,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/ASCII_To_HEX.v,1738082018,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/FIFO.v,,ASCII_To_HEX,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/FIFO.v,1738082005,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/HEX_To_ASCII.v,,FIFO,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/HEX_To_ASCII.v,1738082036,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART.v,,HEX_To_ASCII,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART.v,1738344529,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v,,UART,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v,1738162008,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v,,UART_Input_Manager,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v,1738082462,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_RX.v,,UART_Output_Manager,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_RX.v,1738081872,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_TX.v,,UART_RX,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_TX.v,1738081918,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA.v,,UART_TX,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA.v,1738343811,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v,,VGA,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v,1738345231,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/algor.v,,VGA_Manager,,,,,,,,
+D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/algor.v,1738082262,verilog,,D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sim_1/new/testbench.v,,algor,,,,,,,,

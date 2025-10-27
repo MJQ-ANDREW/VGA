@@ -1,0 +1,472 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Jan 31 21:23:17 2025
+# Process ID: 24308
+# Current directory: D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.runs/synth_1
+# Command line: vivado.exe -log UART.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source UART.tcl
+# Log file: D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.runs/synth_1/UART.vds
+# Journal file: D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.runs/synth_1\vivado.jou
+# Running On: LAPTOP-S2CSN7SD, OS: Windows, CPU Frequency: 3294 MHz, CPU Physical cores: 12, Host memory: 16474 MB
+#-----------------------------------------------------------
+source UART.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/utils_1/imports/synth_1/UART.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/utils_1/imports/synth_1/UART.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top UART -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 20616
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/ProgrammerWorks/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+INFO: [Synth 8-11241] undeclared symbol 'FIFO_valid', assumed default net type 'wire' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v:141]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1216.145 ; gain = 409.855
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'UART' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART.v:4]
+INFO: [Synth 8-6157] synthesizing module 'UART_Input_Manager' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:4]
+	Parameter DIGIT_COUNT bound to: 4 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'UART_RX' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_RX.v:4]
+	Parameter CLOCK_RATE bound to: 100000000 - type: integer 
+	Parameter BAUD_RATE bound to: 9600 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_RX.v:42]
+WARNING: [Synth 8-6090] variable 'baud_counter' is written by both blocking and non-blocking assignments, entire logic could be removed [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_RX.v:74]
+INFO: [Synth 8-6155] done synthesizing module 'UART_RX' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_RX.v:4]
+WARNING: [Synth 8-7071] port 'reset' of module 'UART_RX' is unconnected for instance 'uart_rx' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:21]
+WARNING: [Synth 8-7023] instance 'uart_rx' of module 'UART_RX' has 5 connections declared, but only 4 given [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:21]
+INFO: [Synth 8-6157] synthesizing module 'FIFO' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/FIFO.v:3]
+	Parameter MEM_SIZE bound to: 6 - type: integer 
+	Parameter WORD_SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'FIFO' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/FIFO.v:3]
+WARNING: [Synth 8-7071] port 'full' of module 'FIFO' is unconnected for instance 'FIFO' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:36]
+WARNING: [Synth 8-7071] port 'empty' of module 'FIFO' is unconnected for instance 'FIFO' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:36]
+WARNING: [Synth 8-7023] instance 'FIFO' of module 'FIFO' has 10 connections declared, but only 8 given [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:36]
+INFO: [Synth 8-6157] synthesizing module 'ASCII_To_HEX' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/ASCII_To_HEX.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ASCII_To_HEX' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/ASCII_To_HEX.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'UART_Input_Manager' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v:4]
+INFO: [Synth 8-6157] synthesizing module 'algor' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/algor.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'algor' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/algor.v:4]
+INFO: [Synth 8-6157] synthesizing module 'VGA_Manager' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v:42]
+INFO: [Synth 8-3876] $readmem data file 'colors.mem' is read successfully [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v:97]
+INFO: [Synth 8-3876] $readmem data file 'alphabet.mem' is read successfully [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v:98]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.runs/synth_1/.Xil/Vivado-24308-LAPTOP-S2CSN7SD/realtime/blk_mem_gen_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.runs/synth_1/.Xil/Vivado-24308-LAPTOP-S2CSN7SD/realtime/blk_mem_gen_0_stub.v:5]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v:118]
+INFO: [Synth 8-6155] done synthesizing module 'VGA_Manager' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v:42]
+INFO: [Synth 8-6157] synthesizing module 'VGA' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'VGA' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA.v:18]
+INFO: [Synth 8-6157] synthesizing module 'UART_Output_Manager' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v:4]
+	Parameter ERROR_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'HEX_To_ASCII' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/HEX_To_ASCII.v:4]
+INFO: [Synth 8-226] default block is never used [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/HEX_To_ASCII.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'HEX_To_ASCII' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/HEX_To_ASCII.v:4]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v:79]
+INFO: [Synth 8-6157] synthesizing module 'FIFO__parameterized0' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/FIFO.v:3]
+	Parameter MEM_SIZE bound to: 18 - type: integer 
+	Parameter WORD_SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'FIFO__parameterized0' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/FIFO.v:3]
+INFO: [Synth 8-6157] synthesizing module 'UART_TX' [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_TX.v:4]
+	Parameter CLOCK_RATE bound to: 100000000 - type: integer 
+	Parameter BAUD_RATE bound to: 9600 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_TX.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'UART_TX' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_TX.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'UART_Output_Manager' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'UART' (0#1) [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/UART.v:4]
+WARNING: [Synth 8-3848] Net char_color_list[19] in module/entity VGA_Manager does not have driver. [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v:67]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 1323.484 ; gain = 517.195
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1323.484 ; gain = 517.195
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1323.484 ; gain = 517.195
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1323.484 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'VGA_Manager/frame_buf'
+Finished Parsing XDC File [d:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'VGA_Manager/frame_buf'
+Parsing XDC File [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/constrs_1/new/cdx.xdc]
+Finished Parsing XDC File [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/constrs_1/new/cdx.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.srcs/constrs_1/new/cdx.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/UART_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/UART_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1435.504 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1435.504 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'VGA_Manager/frame_buf' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/ProgrammerWorks/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for VGA_Manager/frame_buf. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'UART_RX'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'algor'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'VGA'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'UART_TX'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'UART_Output_Manager'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   RESET |                              001 |                               00
+          WAIT_START_BIT |                              010 |                               01
+                LOAD_BIT |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'UART_RX'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE2 |                               00 |                               00
+                  iSTATE |                               01 |                               01
+                 iSTATE0 |                               10 |                               10
+                 iSTATE1 |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'algor'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE2 |                               00 |                               00
+                 iSTATE1 |                               01 |                               01
+                  iSTATE |                               10 |                               10
+                 iSTATE0 |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'VGA'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   RESET |                              001 |                               00
+           WAIT_READY_IN |                              010 |                               01
+               SEND_DATA |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'UART_TX'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   RESET |                              001 |                              000
+            PREPARE_DATA |                              010 |                              001
+               SEND_DATA |                              100 |                              010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'UART_Output_Manager'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   20 Bit       Adders := 1     
+	   2 Input   19 Bit       Adders := 2     
+	   2 Input   14 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    5 Bit       Adders := 4     
+	   2 Input    4 Bit       Adders := 7     
+	   2 Input    3 Bit       Adders := 2     
++---Registers : 
+	              144 Bit    Registers := 1     
+	               88 Bit    Registers := 1     
+	               32 Bit    Registers := 3     
+	               20 Bit    Registers := 1     
+	               19 Bit    Registers := 1     
+	               16 Bit    Registers := 2     
+	               14 Bit    Registers := 1     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 3     
+	                9 Bit    Registers := 6     
+	                8 Bit    Registers := 7     
+	                7 Bit    Registers := 3     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 13    
+	                4 Bit    Registers := 15    
+	                3 Bit    Registers := 7     
+	                1 Bit    Registers := 21    
++---RAMs : 
+	              144 Bit	(18 X 8 bit)          RAMs := 1     
+	               48 Bit	(6 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 1     
+	   3 Input   64 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 1     
+	  15 Input   20 Bit        Muxes := 2     
+	   2 Input   20 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 5     
+	   2 Input   14 Bit        Muxes := 1     
+	   3 Input   14 Bit        Muxes := 1     
+	   4 Input   11 Bit        Muxes := 1     
+	   4 Input   10 Bit        Muxes := 1     
+	  25 Input    9 Bit        Muxes := 4     
+	   3 Input    8 Bit        Muxes := 2     
+	  16 Input    8 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 15    
+	   4 Input    5 Bit        Muxes := 5     
+	   3 Input    4 Bit        Muxes := 2     
+	  19 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	   4 Input    4 Bit        Muxes := 2     
+	  15 Input    4 Bit        Muxes := 2     
+	  32 Input    4 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 10    
+	   4 Input    3 Bit        Muxes := 5     
+	  15 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 4     
+	   2 Input    2 Bit        Muxes := 5     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 31    
+	   3 Input    1 Bit        Muxes := 20    
+	   4 Input    1 Bit        Muxes := 26    
+	  19 Input    1 Bit        Muxes := 1     
+	  15 Input    1 Bit        Muxes := 12    
+	  14 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP pixel_counter0, operation Mode is: C+A*(B:0x320).
+DSP Report: operator pixel_counter0 is absorbed into DSP pixel_counter0.
+DSP Report: operator pixel_counter1 is absorbed into DSP pixel_counter0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|VGA_Manager | alphabet   | 32x6          | LUT            | 
+|VGA_Manager | alphabet   | 32x7          | LUT            | 
+|VGA_Manager | alphabet   | 32x9          | LUT            | 
+|VGA_Manager | alphabet   | 32x7          | LUT            | 
+|VGA_Manager | alphabet   | 32x7          | LUT            | 
+|VGA_Manager | alphabet   | 32x9          | LUT            | 
+|VGA_Manager | alphabet   | 32x8          | LUT            | 
+|VGA_Manager | alphabet   | 32x8          | LUT            | 
+|VGA_Manager | alphabet   | 32x6          | LUT            | 
+|VGA_Manager | alphabet   | 32x7          | LUT            | 
+|VGA_Manager | alphabet   | 32x9          | LUT            | 
+|VGA_Manager | alphabet   | 32x7          | LUT            | 
+|VGA_Manager | alphabet   | 32x7          | LUT            | 
+|VGA_Manager | alphabet   | 32x9          | LUT            | 
+|VGA_Manager | alphabet   | 32x8          | LUT            | 
+|VGA_Manager | alphabet   | 32x8          | LUT            | 
++------------+------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+----------------------------------+-----------+----------------------+-------------+
+|Module Name | RTL Object                       | Inference | Size (Depth x Width) | Primitives  | 
++------------+----------------------------------+-----------+----------------------+-------------+
+|UART        | uart_input_manager/FIFO/mem_reg  | Implied   | 8 x 8                | RAM32M x 2  | 
+|UART        | uart_output_manager/FIFO/mem_reg | Implied   | 32 x 8               | RAM32M x 2  | 
++------------+----------------------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|VGA_Manager | C+A*(B:0x320) | 10     | 10     | 10     | -      | 20     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:27 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+----------------------------------+-----------+----------------------+-------------+
+|Module Name | RTL Object                       | Inference | Size (Depth x Width) | Primitives  | 
++------------+----------------------------------+-----------+----------------------+-------------+
+|UART        | uart_input_manager/FIFO/mem_reg  | Implied   | 8 x 8                | RAM32M x 2  | 
+|UART        | uart_output_manager/FIFO/mem_reg | Implied   | 32 x 8               | RAM32M x 2  | 
++------------+----------------------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|VGA_Manager | C+A*B       | 10     | 10     | 10     | -      | 20     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_0 |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |blk_mem_gen |     1|
+|2     |BUFG        |     2|
+|3     |CARRY4      |    39|
+|4     |DSP48E1     |     1|
+|5     |LUT1        |    16|
+|6     |LUT2        |   108|
+|7     |LUT3        |    82|
+|8     |LUT4        |   118|
+|9     |LUT5        |   177|
+|10    |LUT6        |   202|
+|11    |MUXF7       |     1|
+|12    |RAM32M      |     2|
+|13    |RAM32X1D    |     4|
+|14    |FDRE        |   538|
+|15    |FDSE        |     5|
+|16    |IBUF        |     2|
+|17    |OBUF        |    15|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 1435.832 ; gain = 629.543
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:30 . Memory (MB): peak = 1435.832 ; gain = 517.195
+Synthesis Optimization Complete : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1435.832 ; gain = 629.543
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1435.832 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 47 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1439.371 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 6 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 2 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+
+Synth Design complete, checksum: 6b5d9879
+INFO: [Common 17-83] Releasing license: Synthesis
+67 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 1439.371 ; gain = 1028.008
+INFO: [Common 17-1381] The checkpoint 'D:/ProgrammerWorks/VivadoProject/ShemLab5Negovora/ShemLab5Negovora.runs/synth_1/UART.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file UART_utilization_synth.rpt -pb UART_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Jan 31 21:24:00 2025...

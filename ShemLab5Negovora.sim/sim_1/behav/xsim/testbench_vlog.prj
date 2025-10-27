@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ShemLab5Negovora.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/ASCII_To_HEX.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/FIFO.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/HEX_To_ASCII.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/UART.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/UART_Input_Manager.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/UART_Output_Manager.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/UART_RX.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/UART_TX.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/VGA.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/VGA_Manager.v" \
+"../../../../ShemLab5Negovora.srcs/sources_1/new/algor.v" \
+"../../../../ShemLab5Negovora.srcs/sim_1/new/testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

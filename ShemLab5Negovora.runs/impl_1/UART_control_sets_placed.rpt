@@ -1,0 +1,115 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Jan 31 21:24:42 2025
+| Host         : LAPTOP-S2CSN7SD running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file UART_control_sets_placed.rpt
+| Design       : UART
+| Device       : xc7a100t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    37 |
+|    Minimum number of control sets                        |    37 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   120 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    37 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |    10 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     4 |
+| >= 10 to < 12      |     3 |
+| >= 12 to < 14      |     6 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    11 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              63 |           35 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              45 |           15 |
+| Yes          | No                    | No                     |             296 |           92 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             180 |           47 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+--------------------------------------------------------+-----------------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                      Enable Signal                     |                   Set/Reset Signal                  | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+--------------------------------------------------------+-----------------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | uart_output_manager/uart_tx/tx_i_1_n_0                 | uart_output_manager/uart_tx/bit_counter0            |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | uart_output_manager/uart_tx/bit_counter                | uart_output_manager/uart_tx/bit_counter0            |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | aut/cnt_fac[3]_i_1_n_0                                 | uart_input_manager/SR[0]                            |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | VGA_Manager/state                                      |                                                     |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | aut/num                                                | uart_input_manager/SR[0]                            |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | VGA_Manager/x_char[3]_i_1_n_0                          |                                                     |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | aut/cnt_mul[3]_i_1_n_0                                 | uart_input_manager/SR[0]                            |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | VGA_Manager/y_char[3]_i_1_n_0                          |                                                     |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | uart_input_manager/uart_rx/bit_counter                 |                                                     |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | uart_input_manager/FIFO/E[0]                           | uart_input_manager/SR[0]                            |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | VGA_Manager/string_size                                |                                                     |                2 |              5 |         2.50 |
+|  vga_clk       |                                                        |                                                     |                5 |              6 |         1.20 |
+|  clk_IBUF_BUFG | uart_input_manager/FIFO/valid1                         | uart_input_manager/SR[0]                            |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | uart_input_manager/uart_rx/UART_RX_Data_Out[7]_i_1_n_0 | uart_input_manager/uart_rx/UART_RX_Data_Out0        |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | uart_output_manager/FIFO/valid_i_1_n_0                 | uart_input_manager/SR[0]                            |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | uart_output_manager/uart_tx/data_buf                   |                                                     |                2 |              8 |         4.00 |
+|  vga_clk       | VGA/V_counter                                          |                                                     |                5 |             10 |         2.00 |
+|  clk_IBUF_BUFG | VGA_Manager/y0[9]_i_1_n_0                              |                                                     |                4 |             10 |         2.50 |
+|  vga_clk       | VGA/H_counter                                          |                                                     |                4 |             11 |         2.75 |
+|  vga_clk       | VGA/vgaColor                                           | VGA/mem_addr0                                       |                3 |             12 |         4.00 |
+|  clk_IBUF_BUFG | uart_output_manager/char_counter                       | uart_output_manager/char_counter0                   |                5 |             12 |         2.40 |
+|  clk_IBUF_BUFG | uart_input_manager/uart_rx/UART_RX_Ready_Out_reg_0     |                                                     |                2 |             12 |         6.00 |
+|  clk_IBUF_BUFG | uart_output_manager/FIFO/p_0_in__0                     |                                                     |                2 |             12 |         6.00 |
+|  clk_IBUF_BUFG |                                                        | uart_input_manager/uart_rx/baud_counter[13]_i_1_n_0 |                3 |             13 |         4.33 |
+|  clk_IBUF_BUFG | VGA_Manager/x0                                         | VGA_Manager/char_counter[4]_i_1_n_0                 |                4 |             13 |         3.25 |
+|  clk_IBUF_BUFG | uart_output_manager/uart_tx/baud_counter               | uart_output_manager/uart_tx/bit_counter0            |                4 |             15 |         3.75 |
+|  vga_clk       | VGA/mem_addr[0]_i_1_n_0                                | VGA/mem_addr0                                       |                5 |             19 |         3.80 |
+|  clk_IBUF_BUFG | VGA_Manager/frame_buf_addr                             |                                                     |                8 |             19 |         2.38 |
+|  clk_IBUF_BUFG | VGA_Manager/pixel_counter[19]_i_1_n_0                  |                                                     |                8 |             20 |         2.50 |
+|  clk_IBUF_BUFG |                                                        | uart_input_manager/SR[0]                            |               12 |             32 |         2.67 |
+|  clk_IBUF_BUFG | aut/bufer                                              | uart_input_manager/SR[0]                            |                6 |             32 |         5.33 |
+|  clk_IBUF_BUFG | aut/res[31]_i_1_n_0                                    | uart_input_manager/SR[0]                            |                5 |             32 |         6.40 |
+|  clk_IBUF_BUFG | VGA_Manager/string_reg[8][1]_i_1_n_0                   |                                                     |               10 |             33 |         3.30 |
+|  clk_IBUF_BUFG | VGA_Manager/error_reg                                  |                                                     |                9 |             33 |         3.67 |
+|  clk_IBUF_BUFG | aut/E[0]                                               |                                                     |                8 |             48 |         6.00 |
+|  clk_IBUF_BUFG |                                                        |                                                     |               30 |             57 |         1.90 |
+|  clk_IBUF_BUFG | VGA_Manager/color_reg                                  |                                                     |               25 |             83 |         3.32 |
++----------------+--------------------------------------------------------+-----------------------------------------------------+------------------+----------------+--------------+
+
+
